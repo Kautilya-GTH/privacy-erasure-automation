@@ -1,0 +1,27 @@
+{
+  "_note": "Synthetic data. Every person, address, prospect and call below is invented.",
+  "requests": [
+    {"request_id": "RTBF-0001", "received_at": "2026-03-02",
+     "email_body": "Hello, under GDPR Article 17 please erase all data you hold about me. My addresses are Jane.Doe@example.com and jdoe.personal@example.org. Thanks, Jane"},
+    {"request_id": "RTBF-0002", "received_at": "2026-03-05",
+     "email_body": "Please delete my information: omar.r@example.net"},
+    {"request_id": "RTBF-0003", "received_at": "2026-02-01",
+     "email_body": "Remove me from your lists: nobody.here@example.com"}
+  ],
+  "sales_engagement": [
+    {"prospect_id": "P-100", "email": "jane.doe@example.com", "name": "Jane Doe", "sequence": "Q1 webinar follow-up"},
+    {"prospect_id": "P-101", "email": "jdoe.personal@example.org", "name": "Jane Doe", "sequence": "Newsletter"},
+    {"prospect_id": "P-200", "email": "omar.r@example.net", "name": "Omar R", "sequence": "Trial nurture"},
+    {"prospect_id": "P-300", "email": "someone.else@example.com", "name": "Someone Else", "sequence": "Trial nurture"}
+  ],
+  "call_recordings": [
+    {"call_id": "REC-9001", "title": "Discovery call", "conversation_type": "prospect",
+     "participants": ["jane.doe@example.com", "ae.rosa@vendor.example"]},
+    {"call_id": "REC-9002", "title": "Quarterly business review", "conversation_type": "customer",
+     "participants": ["jane.doe@example.com", "csm.priya@vendor.example", "it.lead@example.com"]},
+    {"call_id": "REC-9003", "title": "Trial check-in", "conversation_type": "prospect",
+     "participants": ["omar.r@example.net", "ae.kim@vendor.example"]},
+    {"call_id": "REC-9004", "title": "Internal pipeline review", "conversation_type": "internal",
+     "participants": ["ae.rosa@vendor.example", "ae.kim@vendor.example"]}
+  ]
+}
